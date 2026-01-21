@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function greet() {
+            alert("Welcome to my page!");
+        }
+        function p1() {
+            document.getElementById("p1").style.backgroundColor = "yellow";
+            document.getElementById("p3").style.backgroundColor = "pink";
+        }
+        function p2() {
+            alert("You double clicked the 2nd paragraph!");
+        }
+        function p4() {
+            document.getElementById("p4").style.position = "absolute";
+            document.getElementById("p4").style.left = Math.random() * (window.innerWidth - 100) + "px";
+            document.getElementById("p4").style.top = Math.random() * (window.innerHeight - 20) + "px";
+        }
+    </script>
+</head>
+<body onload="greet()">
+    <h1>shut up header</h1>
+    <p id="p1" onmouseenter="p1()">paragruh</p>
+    <p id="p2" ondblclick="p2()">paragruhh</p>
+    <p id="p3">paragruhhh</p>
+    <p id="p4" onmousemove="p4()">paragruhhhh</p>
+</body>
+</html>
